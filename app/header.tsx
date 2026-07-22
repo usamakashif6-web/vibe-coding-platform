@@ -1,6 +1,8 @@
 import { ToggleWelcome } from '@/components/modals/welcome'
 import { VercelDashed } from '@/components/icons/vercel-dashed'
+import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
+import Link from 'next/link'
 
 interface Props {
   className?: string
@@ -16,6 +18,11 @@ export async function Header({ className }: Props) {
         </span>
       </div>
       <div className="flex items-center ml-auto space-x-1.5">
+        <Link href="/forex">
+          <Button variant="outline" size="sm" className="font-mono text-xs">
+            📈 Open ForexAI App
+          </Button>
+        </Link>
         <ToggleWelcome />
       </div>
     </header>
